@@ -1,0 +1,233 @@
+import { FrameworkControl } from "./types";
+
+export const FRAMEWORK_CONTROLS: FrameworkControl[] = [
+  {
+    id: "ctrl-01",
+    control_code: "SOC2-CC6.1",
+    framework: "SOC 2",
+    title: "MFA & Logical Access Control",
+    requirement_text:
+      "Enforce phishing-resistant multi-factor authentication and least-privilege access across production, identity, and email systems.",
+    severity: "Critical",
+    cadence_days: 90,
+    is_knockout: false,
+    shared_group: "mfa_enforcement",
+  },
+  {
+    id: "ctrl-02",
+    control_code: "SOC2-CC6.6",
+    framework: "SOC 2",
+    title: "Boundary Encryption & TLS Protection",
+    requirement_text:
+      "Protect external system boundaries with TLS 1.2+/1.3 encryption in transit, WAF rules, and encrypted administrative tunnels.",
+    severity: "High",
+    cadence_days: 180,
+    is_knockout: false,
+    shared_group: "encryption_tls",
+  },
+  {
+    id: "ctrl-03",
+    control_code: "SOC2-CC7.2",
+    framework: "SOC 2",
+    title: "Security Monitoring & Incident Response",
+    requirement_text:
+      "Monitor system components continuously for anomalies and execute documented incident triage and escalation procedures every 90 days.",
+    severity: "Critical",
+    cadence_days: 90,
+    is_knockout: false,
+    shared_group: "incident_response",
+  },
+  {
+    id: "ctrl-04",
+    control_code: "SOC2-CC8.1",
+    framework: "SOC 2",
+    title: "Change Management & PR Approvals",
+    requirement_text:
+      "Authorize, peer-review, test, and log all infrastructure and application code changes before production release.",
+    severity: "High",
+    cadence_days: 90,
+    is_knockout: false,
+    shared_group: "change_mgmt",
+  },
+  {
+    id: "ctrl-05",
+    control_code: "ISO-A.5.1",
+    framework: "ISO 27001:2022",
+    title: "Policies for Information Security",
+    requirement_text:
+      "Define, approve via management sign-off, publish, and review information security policies annually.",
+    severity: "High",
+    cadence_days: 365,
+    is_knockout: false,
+    shared_group: "policy_governance",
+  },
+  {
+    id: "ctrl-06",
+    control_code: "ISO-A.8.5",
+    framework: "ISO 27001:2022",
+    title: "Secure Authentication",
+    requirement_text:
+      "Implement strong multi-factor authentication and secure credential handling proportionate to asset classification.",
+    severity: "Critical",
+    cadence_days: 90,
+    is_knockout: false,
+    shared_group: "mfa_enforcement",
+  },
+  {
+    id: "ctrl-07",
+    control_code: "ISO-A.8.24",
+    framework: "ISO 27001:2022",
+    title: "Use of Cryptography & Key Management",
+    requirement_text:
+      "Enforce cryptographic standards for data at rest and in transit with documented 180-day key lifecycle rotation.",
+    severity: "High",
+    cadence_days: 180,
+    is_knockout: false,
+    shared_group: "encryption_tls",
+  },
+  {
+    id: "ctrl-08",
+    control_code: "ISO-A.8.13",
+    framework: "ISO 27001:2022",
+    title: "Information Backup & Restore Testing",
+    requirement_text:
+      "Maintain redundant immutable backups and execute quarterly restore tests verifying recovery point and recovery time objectives.",
+    severity: "Critical",
+    cadence_days: 90,
+    is_knockout: false,
+    shared_group: "immutable_backups",
+  },
+  {
+    id: "ctrl-09",
+    control_code: "HIPAA-164.312(a)",
+    framework: "HIPAA",
+    title: "Access Control & Unique User Identification",
+    requirement_text:
+      "Implement technical policies and quarterly access reviews ensuring unique user IDs and role-restricted access to ePHI.",
+    severity: "Critical",
+    cadence_days: 90,
+    is_knockout: false,
+    shared_group: "access_review",
+  },
+  {
+    id: "ctrl-10",
+    control_code: "HIPAA-164.312(d)",
+    framework: "HIPAA",
+    title: "Person or Entity Authentication",
+    requirement_text:
+      "Verify that persons or entities seeking access to ePHI are authenticated using multi-factor controls.",
+    severity: "Critical",
+    cadence_days: 90,
+    is_knockout: false,
+    shared_group: "mfa_enforcement",
+  },
+  {
+    id: "ctrl-11",
+    control_code: "GDPR-ART32",
+    framework: "GDPR",
+    title: "Security of Processing (Art. 32)",
+    requirement_text:
+      "Implement appropriate technical and organizational measures including strong authentication, encryption, and resilience testing.",
+    severity: "Critical",
+    cadence_days: 180,
+    is_knockout: false,
+    shared_group: "mfa_enforcement",
+  },
+  {
+    id: "ctrl-12",
+    control_code: "GDPR-ART33",
+    framework: "GDPR",
+    title: "72-Hour Personal Data Breach Notification",
+    requirement_text:
+      "Maintain tested breach detection and supervisory authority notification procedures within 72 hours of becoming aware.",
+    severity: "High",
+    cadence_days: 365,
+    is_knockout: false,
+    shared_group: "incident_response",
+  },
+  {
+    id: "ctrl-13",
+    control_code: "CMMC-AC.L1-3.1.1",
+    framework: "CMMC 2.0",
+    title: "Authorized System Access",
+    requirement_text:
+      "Limit information system access to authorized users, processes acting on behalf of users, and verified devices via quarterly reviews.",
+    severity: "High",
+    cadence_days: 90,
+    is_knockout: false,
+    shared_group: "access_review",
+  },
+  {
+    id: "ctrl-14",
+    control_code: "CMMC-IA.L2-3.5.3",
+    framework: "CMMC 2.0",
+    title: "Multifactor Authentication for Privileged & Local Access",
+    requirement_text:
+      "Use replay-resistant multifactor authentication for local and network access to privileged and non-privileged accounts.",
+    severity: "Critical",
+    cadence_days: 90,
+    is_knockout: false,
+    shared_group: "mfa_enforcement",
+  },
+  {
+    id: "ctrl-15",
+    control_code: "INS-MFA-01",
+    framework: "Cyber Insurance",
+    title: "Admin & Email MFA Knockout",
+    requirement_text:
+      "Underwriter mandatory requirement: MFA enforced on 100% of corporate email, cloud admin consoles, and remote VPN/SSO access.",
+    severity: "Critical",
+    cadence_days: 90,
+    is_knockout: true,
+    shared_group: "mfa_enforcement",
+  },
+  {
+    id: "ctrl-16",
+    control_code: "INS-BKP-02",
+    framework: "Cyber Insurance",
+    title: "3-2-1-1-0 Immutable Offline Backups Knockout",
+    requirement_text:
+      "Underwriter mandatory requirement: Air-gapped or immutable object-lock backups segregated from production admin credentials with zero restore errors.",
+    severity: "Critical",
+    cadence_days: 90,
+    is_knockout: true,
+    shared_group: "immutable_backups",
+  },
+  {
+    id: "ctrl-17",
+    control_code: "INS-EDR-03",
+    framework: "Cyber Insurance",
+    title: "Endpoint Detection & Response (EDR) Knockout",
+    requirement_text:
+      "Underwriter mandatory requirement: Managed or open-source EDR agent (e.g., Wazuh, CrowdStrike) deployed on >=95% of workstations and servers.",
+    severity: "Critical",
+    cadence_days: 90,
+    is_knockout: true,
+    shared_group: "edr_coverage",
+  },
+  {
+    id: "ctrl-18",
+    control_code: "INS-IRP-04",
+    framework: "Cyber Insurance",
+    title: "Tested Incident Response Plan Knockout",
+    requirement_text:
+      "Underwriter mandatory requirement: Written Incident Response Plan with annual tabletop exercise evidence and external legal/forensics contacts.",
+    severity: "Critical",
+    cadence_days: 365,
+    is_knockout: true,
+    shared_group: "incident_response",
+  },
+];
+
+export const VALID_CONTROL_CODES = new Set(FRAMEWORK_CONTROLS.map((c) => c.control_code));
+
+export const SHARED_GROUP_LABELS: Record<string, string> = {
+  mfa_enforcement: "MFA & Strong Authentication (6 frameworks)",
+  encryption_tls: "TLS & Cryptographic Key Management (2 frameworks)",
+  incident_response: "Monitoring, IR & Breach Notification (3 frameworks)",
+  change_mgmt: "Change Management & PR Controls (1 framework)",
+  policy_governance: "Security Policy Governance (1 framework)",
+  immutable_backups: "3-2-1-1-0 Immutable Backups & Restore (2 frameworks)",
+  access_review: "Quarterly User Access Reviews (2 frameworks)",
+  edr_coverage: "Endpoint Detection & Response Fleet (1 framework)",
+};
