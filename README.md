@@ -3,7 +3,7 @@
 > **Cross-map one SMB security artifact across SOC 2, ISO 27001:2022, HIPAA, GDPR, CMMC 2.0, and Cyber Insurance — with refusal-safe AI gap scans, bilingual English + Bangla policy drafts, and mandatory human approval gates.**
 
 - **Selected Challenge:** AI SMB Cybersecurity Compliance Copilot
-- **Live Public Demo URL:** *(Updated immediately upon production Vercel deploy)*
+- **Live Public Demo URL:** https://shieldpilot-ai-jade.vercel.app
 - **GitHub Repository:** https://github.com/Shafiur0/shieldpilot-ai
 - **Database:** Supabase Postgres (`ap-southeast-1`, 9 relational tables with Row-Level Security enabled on every table + serverless-safe JSON fallback)
 - **License:** MIT

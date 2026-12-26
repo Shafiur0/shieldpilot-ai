@@ -10,3 +10,8 @@ pnpm-debug.log*
 *.tsbuildinfo
 next-env.d.ts
 /tmp
+.tmp
+supabase/.temp
+
+.vercel
+.env*
