@@ -77,10 +77,11 @@ export async function invokeHybridJsonLlm<T>(options: {
     };
   }
 
+  const openrouterKey = process.env.OPENROUTER_API_KEY?.trim();
   const openaiKey = process.env.OPENAI_API_KEY?.trim();
   const geminiKey = process.env.GEMINI_API_KEY?.trim();
 
-  if (!openaiKey && !geminiKey) {
+  if (!openrouterKey && !openaiKey && !geminiKey) {
     return {
       data: null,
       fallbackUsed: true,
@@ -94,7 +95,39 @@ export async function invokeHybridJsonLlm<T>(options: {
   try {
     let rawText = "";
 
-    if (openaiKey) {
+    if (openrouterKey) {
+      const res = await fetch("https://openrouter.ai/api/v1/chat/completions", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${openrouterKey}`,
+          "HTTP-Referer": "https://shieldpilot-ai-jade.vercel.app",
+          "X-Title": "ShieldPilot AI Compliance Copilot",
+        },
+        signal: controller.signal,
+        body: JSON.stringify({
+          model: process.env.OPENROUTER_MODEL?.trim() || "openai/gpt-4o-mini",
+          response_format: { type: "json_object" },
+          max_tokens: options.maxTokens,
+          temperature: 0.1,
+          messages: [
+            { role: "system", content: options.systemPrompt },
+            { role: "user", content: options.userPrompt },
+          ],
+        }),
+      });
+      if (!res.ok) {
+        return {
+          data: null,
+          fallbackUsed: true,
+          fallbackReason: `OpenRouter HTTP ${res.status}; deterministic fallback used.`,
+        };
+      }
+      const json = (await res.json()) as {
+        choices?: Array<{ message?: { content?: string } }>;
+      };
+      rawText = json.choices?.[0]?.message?.content ?? "";
+    } else if (openaiKey) {
       const res = await fetch("https://api.openai.com/v1/chat/completions", {
         method: "POST",
         headers: {
