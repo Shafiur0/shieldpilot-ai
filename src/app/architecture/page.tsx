@@ -69,10 +69,10 @@ export default function ArchitecturePage() {
             role="img"
             aria-label="ShieldPilot System and 3-Agent Harness Architecture Diagram"
           >
-            <rect x="0" y="0" width="920" height="330" rx="12" fill="#F8FAFC" stroke="#E2E8F0" />
+            <rect x="0" y="0" width="920" height="330" rx="12" fill="#091224" stroke="#223452" />
 
             {/* Column 1: Public UI */}
-            <rect x="24" y="34" width="180" height="262" rx="10" fill="#0B1220" />
+            <rect x="24" y="34" width="180" height="262" rx="10" fill="#111F38" stroke="#2A4066" />
             <text x="114" y="64" textAnchor="middle" fill="#34D399" fontSize="11" fontWeight="700">PUBLIC UI (NO LOGIN WALL)</text>
             <text x="114" y="92" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">12 Routes + /app/*</text>
             <text x="114" y="122" textAnchor="middle" fill="#CBD5E1" fontSize="10">/app • /gaps • /evidence</text>
@@ -85,67 +85,67 @@ export default function ArchitecturePage() {
             <text x="114" y="266" textAnchor="middle" fill="#ECFDF5" fontSize="9">Manager / Admin / Auditor</text>
 
             {/* Arrow 1 -> 2 */}
-            <line x1="204" y1="165" x2="244" y2="165" stroke="#0B1220" strokeWidth="2" />
-            <polygon points="244,165 236,160 236,170" fill="#0B1220" />
+            <line x1="204" y1="165" x2="244" y2="165" stroke="#34D399" strokeWidth="2" />
+            <polygon points="244,165 236,160 236,170" fill="#34D399" />
 
             {/* Column 2: Security & Harness Layer */}
-            <rect x="248" y="34" width="186" height="262" rx="10" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.5" />
-            <text x="341" y="60" textAnchor="middle" fill="#0B1220" fontSize="11" fontWeight="700">API GUARDRAIL LAYER</text>
-            <rect x="264" y="76" width="154" height="46" rx="6" fill="#FEF2F2" stroke="#FECACA" />
-            <text x="341" y="96" textAnchor="middle" fill="#991B1B" fontSize="10" fontWeight="700">Prompt Injection Filter</text>
-            <text x="341" y="111" textAnchor="middle" fill="#B91C1C" fontSize="9">400 Refusal + /audit Log</text>
+            <rect x="248" y="34" width="186" height="262" rx="10" fill="#111F38" stroke="#2A4066" strokeWidth="1.5" />
+            <text x="341" y="60" textAnchor="middle" fill="#E2E8F0" fontSize="11" fontWeight="700">API GUARDRAIL LAYER</text>
+            <rect x="264" y="76" width="154" height="46" rx="6" fill="#3A1520" stroke="#EF4444" />
+            <text x="341" y="96" textAnchor="middle" fill="#FCA5A5" fontSize="10" fontWeight="700">Prompt Injection Filter</text>
+            <text x="341" y="111" textAnchor="middle" fill="#FECACA" fontSize="9">400 Refusal + /audit Log</text>
 
-            <rect x="264" y="134" width="154" height="46" rx="6" fill="#ECFDF5" stroke="#A7F3D0" />
-            <text x="341" y="154" textAnchor="middle" fill="#065F46" fontSize="10" fontWeight="700">Zod + Server RBAC</text>
-            <text x="341" y="169" textAnchor="middle" fill="#047857" fontSize="9">Admin Gate on /approvals</text>
+            <rect x="264" y="134" width="154" height="46" rx="6" fill="#0E302B" stroke="#10B981" />
+            <text x="341" y="154" textAnchor="middle" fill="#6EE7B7" fontSize="10" fontWeight="700">Zod + Server RBAC</text>
+            <text x="341" y="169" textAnchor="middle" fill="#A7F3D0" fontSize="9">Admin Gate on /approvals</text>
 
-            <rect x="264" y="192" width="154" height="46" rx="6" fill="#FFFBEB" stroke="#FDE68A" />
-            <text x="341" y="212" textAnchor="middle" fill="#92400E" fontSize="10" fontWeight="700">Citation Grounding Check</text>
-            <text x="341" y="227" textAnchor="middle" fill="#B45309" fontSize="9">18 Controls Only / Refusal</text>
+            <rect x="264" y="192" width="154" height="46" rx="6" fill="#352811" stroke="#F59E0B" />
+            <text x="341" y="212" textAnchor="middle" fill="#FCD34D" fontSize="10" fontWeight="700">Citation Grounding Check</text>
+            <text x="341" y="227" textAnchor="middle" fill="#FDE68A" fontSize="9">18 Controls Only / Refusal</text>
 
-            <text x="341" y="272" textAnchor="middle" fill="#475569" fontSize="9">force-dynamic • no-store</text>
+            <text x="341" y="272" textAnchor="middle" fill="#94A3B8" fontSize="9">force-dynamic • no-store</text>
 
             {/* Arrow 2 -> 3 */}
-            <line x1="434" y1="165" x2="474" y2="165" stroke="#0B1220" strokeWidth="2" />
-            <polygon points="474,165 466,160 466,170" fill="#0B1220" />
+            <line x1="434" y1="165" x2="474" y2="165" stroke="#34D399" strokeWidth="2" />
+            <polygon points="474,165 466,160 466,170" fill="#34D399" />
 
             {/* Column 3: 3 Scoped Agents */}
-            <rect x="478" y="34" width="212" height="262" rx="10" fill="#FFFFFF" stroke="#0B1220" strokeWidth="1.5" />
-            <text x="584" y="60" textAnchor="middle" fill="#0B1220" fontSize="11" fontWeight="700">3 SCOPED AI AGENTS</text>
+            <rect x="478" y="34" width="212" height="262" rx="10" fill="#111F38" stroke="#10B981" strokeWidth="1.5" />
+            <text x="584" y="60" textAnchor="middle" fill="#34D399" fontSize="11" fontWeight="700">3 SCOPED AI AGENTS</text>
 
-            <rect x="494" y="74" width="180" height="60" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
-            <text x="584" y="92" textAnchor="middle" fill="#0B1220" fontSize="10" fontWeight="700">1. Gap Assessor (Read-Only)</text>
-            <text x="584" y="107" textAnchor="middle" fill="#475569" fontSize="9">600 tok / 10s • GapAssessmentSchema</text>
-            <text x="584" y="121" textAnchor="middle" fill="#059669" fontSize="9">No DB writes • Refuses out-of-scope</text>
+            <rect x="494" y="74" width="180" height="60" rx="6" fill="#182946" stroke="#2D4369" />
+            <text x="584" y="92" textAnchor="middle" fill="#F8FAFC" fontSize="10" fontWeight="700">1. Gap Assessor (Read-Only)</text>
+            <text x="584" y="107" textAnchor="middle" fill="#CBD5E1" fontSize="9">600 tok / 10s • GapAssessmentSchema</text>
+            <text x="584" y="121" textAnchor="middle" fill="#34D399" fontSize="9">No DB writes • Refuses out-of-scope</text>
 
-            <rect x="494" y="144" width="180" height="60" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
-            <text x="584" y="162" textAnchor="middle" fill="#0B1220" fontSize="10" fontWeight="700">2. Policy Drafter (Draft-Only)</text>
-            <text x="584" y="177" textAnchor="middle" fill="#475569" fontSize="9">1,200 tok / 10s • EN + Bangla</text>
-            <text x="584" y="191" textAnchor="middle" fill="#D97706" fontSize="9">Forbidden: status=&quot;Published&quot;</text>
+            <rect x="494" y="144" width="180" height="60" rx="6" fill="#182946" stroke="#2D4369" />
+            <text x="584" y="162" textAnchor="middle" fill="#F8FAFC" fontSize="10" fontWeight="700">2. Policy Drafter (Draft-Only)</text>
+            <text x="584" y="177" textAnchor="middle" fill="#CBD5E1" fontSize="9">1,200 tok / 10s • EN + Bangla</text>
+            <text x="584" y="191" textAnchor="middle" fill="#FCD34D" fontSize="9">Forbidden: status=&quot;Published&quot;</text>
 
-            <rect x="494" y="214" width="180" height="66" rx="6" fill="#F1F5F9" stroke="#CBD5E1" />
-            <text x="584" y="232" textAnchor="middle" fill="#0B1220" fontSize="10" fontWeight="700">3. Insurance &amp; Audit Agent</text>
-            <text x="584" y="247" textAnchor="middle" fill="#475569" fontSize="9">600 tok / 10s • ReadinessReport</text>
-            <text x="584" y="261" textAnchor="middle" fill="#059669" fontSize="9">Hybrid LLM -&gt; Deterministic Fallback</text>
+            <rect x="494" y="214" width="180" height="66" rx="6" fill="#182946" stroke="#2D4369" />
+            <text x="584" y="232" textAnchor="middle" fill="#F8FAFC" fontSize="10" fontWeight="700">3. Insurance &amp; Audit Agent</text>
+            <text x="584" y="247" textAnchor="middle" fill="#CBD5E1" fontSize="9">600 tok / 10s • ReadinessReport</text>
+            <text x="584" y="261" textAnchor="middle" fill="#34D399" fontSize="9">Hybrid LLM -&gt; Deterministic Fallback</text>
 
             {/* Arrow 3 -> 4 */}
-            <line x1="690" y1="165" x2="730" y2="165" stroke="#0B1220" strokeWidth="2" />
-            <polygon points="730,165 722,160 722,170" fill="#0B1220" />
+            <line x1="690" y1="165" x2="730" y2="165" stroke="#34D399" strokeWidth="2" />
+            <polygon points="730,165 722,160 722,170" fill="#34D399" />
 
             {/* Column 4: Unified Store */}
-            <rect x="734" y="34" width="162" height="262" rx="10" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.5" />
-            <text x="815" y="60" textAnchor="middle" fill="#0B1220" fontSize="11" fontWeight="700">UNIFIED STORE</text>
-            <rect x="748" y="80" width="134" height="72" rx="6" fill="#ECFDF5" stroke="#6EE7B7" />
-            <text x="815" y="102" textAnchor="middle" fill="#065F46" fontSize="10" fontWeight="700">Supabase Postgres</text>
-            <text x="815" y="118" textAnchor="middle" fill="#047857" fontSize="9">9 Relational Tables</text>
-            <text x="815" y="133" textAnchor="middle" fill="#047857" fontSize="9">RLS Enabled • ap-se-1</text>
+            <rect x="734" y="34" width="162" height="262" rx="10" fill="#111F38" stroke="#2A4066" strokeWidth="1.5" />
+            <text x="815" y="60" textAnchor="middle" fill="#E2E8F0" fontSize="11" fontWeight="700">UNIFIED STORE</text>
+            <rect x="748" y="80" width="134" height="72" rx="6" fill="#0E302B" stroke="#10B981" />
+            <text x="815" y="102" textAnchor="middle" fill="#6EE7B7" fontSize="10" fontWeight="700">Supabase Postgres</text>
+            <text x="815" y="118" textAnchor="middle" fill="#A7F3D0" fontSize="9">9 Relational Tables</text>
+            <text x="815" y="133" textAnchor="middle" fill="#A7F3D0" fontSize="9">RLS Enabled • ap-se-1</text>
 
-            <rect x="748" y="168" width="134" height="60" rx="6" fill="#F8FAFC" stroke="#CBD5E1" strokeDasharray="4 2" />
-            <text x="815" y="190" textAnchor="middle" fill="#334155" fontSize="10" fontWeight="700">Serverless Fallback</text>
-            <text x="815" y="206" textAnchor="middle" fill="#64748B" fontSize="9">/tmp JSON State</text>
+            <rect x="748" y="168" width="134" height="60" rx="6" fill="#182946" stroke="#334E7A" strokeDasharray="4 2" />
+            <text x="815" y="190" textAnchor="middle" fill="#CBD5E1" fontSize="10" fontWeight="700">Serverless Fallback</text>
+            <text x="815" y="206" textAnchor="middle" fill="#94A3B8" fontSize="9">/tmp JSON State</text>
 
-            <rect x="748" y="242" width="134" height="38" rx="6" fill="#0B1220" />
-            <text x="815" y="265" textAnchor="middle" fill="#34D399" fontSize="10" fontWeight="700">10-Case Eval Suite</text>
+            <rect x="748" y="242" width="134" height="38" rx="6" fill="#059669" />
+            <text x="815" y="265" textAnchor="middle" fill="#FFFFFF" fontSize="10" fontWeight="700">10-Case Eval Suite</text>
           </svg>
         </div>
       </section>
